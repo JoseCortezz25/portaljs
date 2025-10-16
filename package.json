@@ -1,0 +1,27 @@
+{
+  "name": "portaljs",
+  "version": "0.0.0",
+  "description": "",
+  "main": "index.js",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --parallel --filter portaljs dev --filter playground dev",
+    "dev:lib": "pnpm --filter portaljs dev",
+    "dev:playground": "pnpm --filter playground dev",
+    "build": "pnpm --filter portaljs build",
+    "build:playground": "pnpm --filter playground build",
+    "typecheck": "pnpm --filter portaljs typecheck",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "Alfonso Chavarro",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.1",
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.9",
+    "vite-plugin-dts": "^4.5.4"
+  }
+}

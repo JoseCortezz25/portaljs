@@ -1,0 +1,38 @@
+{
+  "name": "portaljs",
+  "version": "0.1.0",
+  "description": "Framework-agnostic portal/modal library",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "vite build --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "modal",
+    "dialog",
+    "portal",
+    "framework-agnostic",
+    "vanilla-js",
+    "typescript"
+  ],
+  "author": "Alfonso Chavarro",
+  "license": "MIT"
+}

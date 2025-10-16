@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modal Library - Playground</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🎭 Modal Library</h1>
+        <p>Playground para probar tu librería de modales</p>
+      </header>
+
+      <button data-portal="open" id="open-modal">open modal</button>
+
+      <div data-portal="container" data-portal-status="closed" id="modal">
+        <div data-portal="overlay"></div>
+        <div data-portal="content">
+          <h2>lorem ipsum dolor sit amet</h2>
+          <p>
+            lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet consectetur
+            adipisicing elit. Quisquam, quos.
+          </p>
+          <button data-portal="close" id="close-modal">close modal</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
